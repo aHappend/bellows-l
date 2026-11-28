@@ -4,9 +4,9 @@
   "gate": "board_hil",
   "status": "passed",
   "device": "10AX115N3F40E2SG",
-  "interface": "PCIe Gen3x8 MMIO + 8 GiB DDR4-2133 DMA",
+  "interface": "PCIe Gen3x8 MMIO/DMA + DDR4-2133",
   "programmed_image_sha256": "a2ae14636f86610b3fbde783a70c3102f4e51587583ae6fe39e83bea7c1371dc",
   "deterministic_across_runs": true,
   "physical_runs_verified": 3,
-  "timestamp_utc": "2026-11-25T19:36:54.154843+00:00"
+  "timestamp_utc": "2026-11-25T19:51:19.514916+00:00"
 }

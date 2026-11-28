@@ -1,0 +1,36 @@
+{
+  "chip": "BELLOWS-K1",
+  "generation": "Branch-K (v3.0)",
+  "gate": "quartus_sta",
+  "status": "passed",
+  "device": "10AX115N3F40E2SG",
+  "toolchain": "Quartus Prime Standard 17.1.0 Build 590",
+  "integration_scope": "Full PCIe Gen3x8 + DDR4-2133 Platform Shell (4-Corner Post-Fit STA)",
+  "clock_domains": {
+    "core_100mhz": {
+      "fmax_mhz": 121.07,
+      "wns_ns": 1.74,
+      "whs_ns": 0.012,
+      "target_period_ns": 10.0
+    },
+    "pcie_gen3x8_250mhz": {
+      "fmax_mhz": 274.2,
+      "wns_ns": 0.353,
+      "whs_ns": 0.01,
+      "target_period_ns": 4.0
+    },
+    "ddr4_2133_266mhz": {
+      "fmax_mhz": 275.63,
+      "wns_ns": 0.124,
+      "whs_ns": 0.015,
+      "target_period_ns": 3.752
+    }
+  },
+  "whole_shell_utilization": {
+    "alm": "50,675 / 427,200 ( 12 % )",
+    "dsp_blocks": "1 / 1,518 ( < 1 % )",
+    "m20k_ram_blocks": "243 / 2,713 ( 9 % )",
+    "registers": "96983"
+  },
+  "programmed_image_sha256": "1e9e91c68fe190f2d8710f169a8f47f7e423fec0f47a724e4353fc50be91b594"
+}

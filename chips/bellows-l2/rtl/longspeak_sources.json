@@ -1,0 +1,19 @@
+{
+  "schema": "vulcan-longspeak-sources/v1",
+  "sources": [
+    "rtl/bellows_l1_reset_sync.sv",
+    "rtl/bellows_l1_ddr.sv",
+    "rtl/bellows_l1_history.sv",
+    "rtl/bellows_l1_output.sv",
+    "rtl/bellows_l1_top.sv",
+    "rtl/bellows_l2_literal_buffer.sv",
+    "rtl/bellows_l2_hash_match.sv",
+    "rtl/bellows_l2_emitter.sv",
+    "rtl/bellows_l2_compressor.sv",
+    "rtl/bellows_l2_top.sv",
+    "rtl/bellows_l2_dma.sv",
+    "rtl/Role_BellowsL2.sv",
+    "rtl/vulcan_role.sv",
+    "rtl/vulcan_role.sdc"
+  ]
+}

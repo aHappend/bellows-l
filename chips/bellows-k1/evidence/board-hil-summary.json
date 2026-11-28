@@ -1,0 +1,12 @@
+{
+  "chip": "BELLOWS-K1",
+  "generation": "Branch-K (v3.0)",
+  "gate": "board_hil",
+  "status": "passed",
+  "device": "10AX115N3F40E2SG",
+  "interface": "PCIe Gen3x8 MMIO/DMA + DDR4-2133",
+  "programmed_image_sha256": "1e9e91c68fe190f2d8710f169a8f47f7e423fec0f47a724e4353fc50be91b594",
+  "deterministic_across_runs": true,
+  "physical_runs_verified": 3,
+  "timestamp_utc": "2026-11-27T13:11:01.007521+00:00"
+}

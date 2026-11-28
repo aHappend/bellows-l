@@ -1,0 +1,13 @@
+{
+  "schema": "bellows-k1-softshell-cases/v1",
+  "cases": [
+    {"id": "resident_bf16", "transport": "resident", "pattern": "sparse", "bytes": 2082, "mode": 0},
+    {"id": "resident_fp16", "transport": "resident", "pattern": "shared", "bytes": 2078, "mode": 1},
+    {"id": "dma_bf16", "transport": "dma", "pattern": "entropy", "bytes": 1538, "mode": 0},
+    {"id": "dma_fp16", "transport": "dma", "pattern": "shared", "bytes": 3074, "mode": 1},
+    {"id": "dma_bad_prefix", "transport": "dma", "faults": "planes", "prefix_bytes": 2048},
+    {"id": "resident_short_capacity", "transport": "resident", "faults": "capacity", "prefix_bytes": 1024},
+    {"id": "resident_split", "transport": "resident", "pattern": "split", "bytes": 1058, "mode": 0},
+    {"id": "resident_descriptor", "transport": "resident", "pattern": "shared", "bytes": 64, "mode": 3}
+  ]
+}

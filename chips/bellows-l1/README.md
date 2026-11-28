@@ -16,12 +16,12 @@ This directory contains the **Vulcan 3.0 full-shell silicon release** of `BELLOW
 | **Platform Integration Scope** | Full PCIe Gen3x8 + DDR4-2133 Platform Shell (All 95 Active Clocks Closed) |
 | **Core Clock STA (`100 MHz` Target)** | **`133.71 MHz`** (`WNS +2.521 ns`, `WHS +0.015 ns`) |
 | **PCIe / DDR4 Clock Closure** | PCIe `coreclkout`: **`279.02 MHz`** · DDR4 `usr_clk`: **`301.93 MHz`** |
-| **Whole-Shell Resource Utilization** | `43,780 / 427,200 ( 10 % ) ALMs` · `1 / 1,518 ( < 1 % ) DSPs` · `206 / 2,713 ( 8 % ) M20K` |
-| **Physical Board HIL (`PCIe Gen3x8 + DDR4`)** | **PASSED** (`rpd_sha256: a2ae14636f86610b…`) |
+| **Whole-Shell Resource Utilization** | `43,213 / 427,200 ( 10 % ) ALMs` · `1 / 1,518 ( < 1 % ) DSPs` · `235 / 2,713 ( 9 % ) M20K` |
+| **Physical Board HIL (`PCIe Gen3x8 + DDR4`)** | **PASSED** (`rpd_sha256: a2ae14636f86610b…`, `3` deterministic runs) |
 
 ## Directory Contents
 
 - [`REPORT.pdf`](REPORT.pdf) — Complete engineering report (architecture, RTL design, verification matrix, 4-corner STA, physical HIL, and matched CPU/GPU benchmarks)
-- [`rtl/`](rtl/) — Synthesizable SystemVerilog RTL and timing constraints (`9` files: `Role_BellowsL1.sv`, `bellows_l1_ddr.sv`, `bellows_l1_dma.sv`, `bellows_l1_history.sv`, `bellows_l1_output.sv`, `bellows_l1_reset_sync.sv`, `bellows_l1_top.sv`, `vulcan_role.sdc`, `vulcan_role.sv`)
-- [`tests/`](tests/) — Verification testbenches, reference models, and matched CPU/GPU benchmark harnesses (`9` files)
+- [`rtl/`](rtl/) — Synthesizable SystemVerilog RTL and timing constraints (`10` files)
+- [`tests/`](tests/) — Verification testbenches, reference models, and matched CPU/GPU/HIL harnesses (`12` files)
 - [`evidence/`](evidence/) — Public post-fit STA ([`quartus-sta-summary.json`](evidence/quartus-sta-summary.json)) and physical board HIL ([`board-hil-summary.json`](evidence/board-hil-summary.json)) receipts

@@ -1,0 +1,9 @@
+{
+  "schema": "vulcan-longspeak-sources/v1",
+  "sources": [
+    "rtl/bellows_k1_stream.sv",
+    "rtl/bellows_k1_ddr.sv",
+    "rtl/vulcan_role.sv",
+    "rtl/vulcan_role.sdc"
+  ]
+}
